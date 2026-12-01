@@ -74,6 +74,15 @@ With viper_console installed:
 - **Spotify Web API** by Spotify
 - **GTA VI** by Rockstar Games / Take-Two Interactive
 
+
+## Support
+
+If you enjoy this mod, consider supporting the development:
+
+[![Donate](https://img.shields.io/badge/Donate-Streamlabs-blue?style=for-the-badge&logo=streamlabs)](https://streamlabs.com/drtai007/tip)
+
+**Tip link:** https://streamlabs.com/drtai007/tip
+
 ## License
 GPL-3.0-or-later (same as VIper)
 
