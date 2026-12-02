@@ -73,9 +73,17 @@ With viper_console installed:
 - **VIctory** (Xbox emulator) by [Marvisak](https://github.com/Marvisak/VIctory) and [trustno1-coder](https://github.com/trustno1-coder/VIctory-NVIDIA)
 - **Spotify Web API** by Spotify
 - **GTA VI** by Rockstar Games / Take-Two Interactive
+
+## Support
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-whovswho80g-yellow?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/whovswho80g)
+
+**Buy Me a Coffee:** https://buymeacoffee.com/whovswho80g
+
 ## License
 GPL-3.0-or-later (same as VIper)
 
 ## Note
 This is a copy of the example mod from the VIper repository, shared here for convenience. The original is at [gitlab.com/viper-mods-group/viper](https://gitlab.com/viper-mods-group/viper).
+
 
